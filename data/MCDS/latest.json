@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "ticker": "MCDS",
   "holdings": [
     {
       "name": "JPMORGAN PRIME MONEY",
       "ticker": "JIMXX",
       "identifier": "46637K844",
-      "pct_of_fund": 3.78,
-      "quantity": 293905,
-      "market_value": 293905.45,
+      "pct_of_fund": 3.74,
+      "quantity": 292689,
+      "market_value": 292689.01,
       "sector": "",
       "industry": "",
       "security_type": "MONEY MARKET"
@@ -19,7 +19,7 @@
       "identifier": "14149Y108",
       "pct_of_fund": 1.35,
       "quantity": 381,
-      "market_value": 104927.4,
+      "market_value": 105959.91,
       "sector": "Health Care",
       "industry": "Health Care Providers & Services",
       "security_type": "DOMESTIC COMMON STOCK"
@@ -28,9 +28,9 @@
       "name": "HEWLETT PACKARD",
       "ticker": "HPE",
       "identifier": "42824C109",
-      "pct_of_fund": 1.18,
+      "pct_of_fund": 1.2,
       "quantity": 1886,
-      "market_value": 91527.58,
+      "market_value": 94205.7,
       "sector": "Information Technology",
       "industry": "Computers & Peripherals",
       "security_type": "DOMESTIC COMMON STOCK"
@@ -39,9 +39,9 @@
       "name": "WESTINGHOUSE AIR BRAKE",
       "ticker": "WAB",
       "identifier": "929740108",
-      "pct_of_fund": 1.1,
+      "pct_of_fund": 1.11,
       "quantity": 299,
-      "market_value": 85241.91,
+      "market_value": 86563.49,
       "sector": "Industrials",
       "industry": "Machinery",
       "security_type": "DOMESTIC COMMON STOCK"
@@ -52,7 +52,7 @@
       "identifier": "74834L100",
       "pct_of_fund": 1.09,
       "quantity": 316,
-      "market_value": 85152.52,
+      "market_value": 85474.84,
       "sector": "Health Care",
       "industry": "Health Care Providers & Services",
       "security_type": "DOMESTIC COMMON STOCK"
@@ -63,7 +63,7 @@
       "identifier": "857477103",
       "pct_of_fund": 1.03,
       "quantity": 511,
-      "market_value": 79884.63,
+      "market_value": 80487.61,
       "sector": "Financials",
       "industry": "Capital Markets",
       "security_type": "DOMESTIC COMMON STOCK"
@@ -72,9 +72,9 @@
       "name": "CHENIERE ENERGY INC",
       "ticker": "LNG",
       "identifier": "16411R208",
-      "pct_of_fund": 0.96,
+      "pct_of_fund": 0.95,
       "quantity": 241,
-      "market_value": 75057.04,
+      "market_value": 74584.68,
       "sector": "Energy",
       "industry": "Oil, Gas & Consumable Fuels",
       "security_type": "DOMESTIC COMMON STOCK"
@@ -85,7 +85,7 @@
       "identifier": "28176E108",
       "pct_of_fund": 0.95,
       "quantity": 700,
-      "market_value": 74053.0,
+      "market_value": 74039.0,
       "sector": "Health Care",
       "industry": "Health Care Equipment & Supplies",
       "security_type": "DOMESTIC COMMON STOCK"
@@ -94,9 +94,9 @@
       "name": "DOVER CORP COMMON STOCK",
       "ticker": "DOV",
       "identifier": "260003108",
-      "pct_of_fund": 0.95,
+      "pct_of_fund": 0.94,
       "quantity": 376,
-      "market_value": 73586.96,
+      "market_value": 73462.88,
       "sector": "Industrials",
       "industry": "Machinery",
       "security_type": "DOMESTIC COMMON STOCK"
@@ -107,7 +107,7 @@
       "identifier": "71377A103",
       "pct_of_fund": 0.93,
       "quantity": 655,
-      "market_value": 72711.55,
+      "market_value": 73124.2,
       "sector": "Consumer Staples",
       "industry": "Consumer Staples Distribution & Retail",
       "security_type": "DOMESTIC COMMON STOCK"
@@ -118,9 +118,20 @@
       "identifier": "98389B100",
       "pct_of_fund": 0.93,
       "quantity": 920,
-      "market_value": 72615.6,
+      "market_value": 73048.0,
       "sector": "Utilities",
       "industry": "Electric Utilities",
+      "security_type": "DOMESTIC COMMON STOCK"
+    },
+    {
+      "name": "AMETEK INC COMMON STOCK",
+      "ticker": "AME",
+      "identifier": "031100100",
+      "pct_of_fund": 0.91,
+      "quantity": 295,
+      "market_value": 71112.7,
+      "sector": "Industrials",
+      "industry": "Electrical Equipment",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
@@ -129,20 +140,9 @@
       "identifier": "125896100",
       "pct_of_fund": 0.9,
       "quantity": 1007,
-      "market_value": 70147.62,
+      "market_value": 70661.19,
       "sector": "Utilities",
       "industry": "Multi-Utilities",
-      "security_type": "DOMESTIC COMMON STOCK"
-    },
-    {
-      "name": "AMETEK INC COMMON STOCK",
-      "ticker": "AME",
-      "identifier": "031100100",
-      "pct_of_fund": 0.9,
-      "quantity": 295,
-      "market_value": 70012.35,
-      "sector": "Industrials",
-      "industry": "Electrical Equipment",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
@@ -151,7 +151,7 @@
       "identifier": "G0450A105",
       "pct_of_fund": 0.9,
       "quantity": 686,
-      "market_value": 69972.0,
+      "market_value": 70225.82,
       "sector": "Financials",
       "industry": "Insurance",
       "security_type": "DOMESTIC COMMON STOCK"
@@ -162,7 +162,7 @@
       "identifier": "237194105",
       "pct_of_fund": 0.89,
       "quantity": 286,
-      "market_value": 69638.14,
+      "market_value": 69595.24,
       "sector": "Consumer Discretionary",
       "industry": "Hotels, Restaurants & Leisure",
       "security_type": "DOMESTIC COMMON STOCK"
@@ -173,18 +173,29 @@
       "identifier": "29364G103",
       "pct_of_fund": 0.88,
       "quantity": 656,
-      "market_value": 68466.72,
+      "market_value": 69155.52,
       "sector": "Utilities",
       "industry": "Electric Utilities",
+      "security_type": "DOMESTIC COMMON STOCK"
+    },
+    {
+      "name": "HUMANA INC COMMON STOCK",
+      "ticker": "HUM",
+      "identifier": "444859102",
+      "pct_of_fund": 0.88,
+      "quantity": 159,
+      "market_value": 68986.13,
+      "sector": "Health Care",
+      "industry": "Health Care Providers & Services",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
       "name": "LOEWS CORP COMMON STOCK",
       "ticker": "L",
       "identifier": "540424108",
-      "pct_of_fund": 0.88,
+      "pct_of_fund": 0.87,
       "quantity": 648,
-      "market_value": 68104.8,
+      "market_value": 68331.6,
       "sector": "Financials",
       "industry": "Insurance",
       "security_type": "DOMESTIC COMMON STOCK"
@@ -195,20 +206,31 @@
       "identifier": "754730109",
       "pct_of_fund": 0.87,
       "quantity": 443,
-      "market_value": 67876.46,
+      "market_value": 68102.39,
       "sector": "Financials",
       "industry": "Capital Markets",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
-      "name": "HUMANA INC COMMON STOCK",
-      "ticker": "HUM",
-      "identifier": "444859102",
+      "name": "TD SYNNEX CORP COMMON",
+      "ticker": "SNX",
+      "identifier": "87162W100",
       "pct_of_fund": 0.86,
-      "quantity": 159,
-      "market_value": 67241.1,
-      "sector": "Health Care",
-      "industry": "Health Care Providers & Services",
+      "quantity": 277,
+      "market_value": 67200.2,
+      "sector": "Information Technology",
+      "industry": "Electronic Equipment, Instruments & Components",
+      "security_type": "DOMESTIC COMMON STOCK"
+    },
+    {
+      "name": "UNITED RENTALS INC COMMON",
+      "ticker": "URI",
+      "identifier": "911363109",
+      "pct_of_fund": 0.85,
+      "quantity": 59,
+      "market_value": 66753.78,
+      "sector": "Industrials",
+      "industry": "Trading Companies & Distributors",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
@@ -217,20 +239,9 @@
       "identifier": "416515104",
       "pct_of_fund": 0.85,
       "quantity": 519,
-      "market_value": 66395.67,
+      "market_value": 66307.44,
       "sector": "Financials",
       "industry": "Insurance",
-      "security_type": "DOMESTIC COMMON STOCK"
-    },
-    {
-      "name": "TD SYNNEX CORP COMMON",
-      "ticker": "SNX",
-      "identifier": "87162W100",
-      "pct_of_fund": 0.85,
-      "quantity": 277,
-      "market_value": 66039.57,
-      "sector": "Information Technology",
-      "industry": "Electronic Equipment, Instruments & Components",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
@@ -239,20 +250,9 @@
       "identifier": "55261F104",
       "pct_of_fund": 0.85,
       "quantity": 348,
-      "market_value": 65841.6,
+      "market_value": 66304.44,
       "sector": "Financials",
       "industry": "Commercial Banks",
-      "security_type": "DOMESTIC COMMON STOCK"
-    },
-    {
-      "name": "NATERA INC COMMON STOCK",
-      "ticker": "NTRA",
-      "identifier": "632307104",
-      "pct_of_fund": 0.84,
-      "quantity": 208,
-      "market_value": 65601.12,
-      "sector": "Health Care",
-      "industry": "Biotechnology",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
@@ -261,42 +261,31 @@
       "identifier": "053332102",
       "pct_of_fund": 0.84,
       "quantity": 22,
-      "market_value": 65292.48,
+      "market_value": 65532.72,
       "sector": "Consumer Discretionary",
       "industry": "Specialty Retail",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
-      "name": "UNITED RENTALS INC COMMON",
-      "ticker": "URI",
-      "identifier": "911363109",
-      "pct_of_fund": 0.84,
-      "quantity": 59,
-      "market_value": 65151.93,
-      "sector": "Industrials",
-      "industry": "Trading Companies & Distributors",
+      "name": "NATERA INC COMMON STOCK",
+      "ticker": "NTRA",
+      "identifier": "632307104",
+      "pct_of_fund": 0.83,
+      "quantity": 208,
+      "market_value": 65205.92,
+      "sector": "Health Care",
+      "industry": "Biotechnology",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
       "name": "DELTA AIR LINES INC",
       "ticker": "DAL",
       "identifier": "247361702",
-      "pct_of_fund": 0.81,
+      "pct_of_fund": 0.82,
       "quantity": 770,
-      "market_value": 63363.3,
+      "market_value": 64372.0,
       "sector": "Industrials",
       "industry": "Passenger Airlines",
-      "security_type": "DOMESTIC COMMON STOCK"
-    },
-    {
-      "name": "IQVIA HOLDINGS INC COMMON",
-      "ticker": "IQV",
-      "identifier": "46266C105",
-      "pct_of_fund": 0.81,
-      "quantity": 232,
-      "market_value": 63062.24,
-      "sector": "Health Care",
-      "industry": "Life Sciences Tools & Services",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
@@ -305,9 +294,20 @@
       "identifier": "H2906T109",
       "pct_of_fund": 0.81,
       "quantity": 226,
-      "market_value": 62798.62,
+      "market_value": 63596.4,
       "sector": "Consumer Discretionary",
       "industry": "Household Durables",
+      "security_type": "DOMESTIC COMMON STOCK"
+    },
+    {
+      "name": "IQVIA HOLDINGS INC COMMON",
+      "ticker": "IQV",
+      "identifier": "46266C105",
+      "pct_of_fund": 0.81,
+      "quantity": 232,
+      "market_value": 63178.24,
+      "sector": "Health Care",
+      "industry": "Life Sciences Tools & Services",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
@@ -316,7 +316,7 @@
       "identifier": "92276F100",
       "pct_of_fund": 0.8,
       "quantity": 687,
-      "market_value": 62297.16,
+      "market_value": 63032.25,
       "sector": "Real Estate",
       "industry": "Health Care REITs",
       "security_type": "REIT"
@@ -327,7 +327,7 @@
       "identifier": "023608102",
       "pct_of_fund": 0.79,
       "quantity": 572,
-      "market_value": 61673.04,
+      "market_value": 62119.2,
       "sector": "Utilities",
       "industry": "Multi-Utilities",
       "security_type": "DOMESTIC COMMON STOCK"
@@ -338,7 +338,7 @@
       "identifier": "384802104",
       "pct_of_fund": 0.76,
       "quantity": 42,
-      "market_value": 59277.12,
+      "market_value": 59906.7,
       "sector": "Industrials",
       "industry": "Trading Companies & Distributors",
       "security_type": "DOMESTIC COMMON STOCK"
@@ -349,7 +349,7 @@
       "identifier": "422806208",
       "pct_of_fund": 0.76,
       "quantity": 232,
-      "market_value": 59178.56,
+      "market_value": 59285.28,
       "sector": "Industrials",
       "industry": "Aerospace & Defense",
       "security_type": "DOMESTIC COMMON STOCK"
@@ -360,7 +360,7 @@
       "identifier": "92939U106",
       "pct_of_fund": 0.74,
       "quantity": 500,
-      "market_value": 57925.0,
+      "market_value": 58315.0,
       "sector": "Utilities",
       "industry": "Multi-Utilities",
       "security_type": "DOMESTIC COMMON STOCK"
@@ -371,9 +371,31 @@
       "identifier": "G50871105",
       "pct_of_fund": 0.74,
       "quantity": 243,
-      "market_value": 57717.36,
+      "market_value": 58051.49,
       "sector": "Health Care",
       "industry": "Pharmaceuticals",
+      "security_type": "DOMESTIC COMMON STOCK"
+    },
+    {
+      "name": "MARTIN MARIETTA MATERIALS",
+      "ticker": "MLM",
+      "identifier": "573284106",
+      "pct_of_fund": 0.73,
+      "quantity": 101,
+      "market_value": 56937.74,
+      "sector": "Materials",
+      "industry": "Construction Materials",
+      "security_type": "DOMESTIC COMMON STOCK"
+    },
+    {
+      "name": "JB HUNT TRANSPORT",
+      "ticker": "JBHT",
+      "identifier": "445658107",
+      "pct_of_fund": 0.73,
+      "quantity": 253,
+      "market_value": 56821.27,
+      "sector": "Industrials",
+      "industry": "Ground Transportation",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
@@ -382,31 +404,9 @@
       "identifier": "592688105",
       "pct_of_fund": 0.73,
       "quantity": 34,
-      "market_value": 56842.56,
+      "market_value": 56809.24,
       "sector": "Health Care",
       "industry": "Life Sciences Tools & Services",
-      "security_type": "DOMESTIC COMMON STOCK"
-    },
-    {
-      "name": "JB HUNT TRANSPORT",
-      "ticker": "JBHT",
-      "identifier": "445658107",
-      "pct_of_fund": 0.72,
-      "quantity": 253,
-      "market_value": 56178.65,
-      "sector": "Industrials",
-      "industry": "Ground Transportation",
-      "security_type": "DOMESTIC COMMON STOCK"
-    },
-    {
-      "name": "TELEDYNE TECHNOLOGIES INC",
-      "ticker": "TDY",
-      "identifier": "879360105",
-      "pct_of_fund": 0.72,
-      "quantity": 83,
-      "market_value": 56102.19,
-      "sector": "Information Technology",
-      "industry": "Electronic Equipment, Instruments & Components",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
@@ -415,7 +415,7 @@
       "identifier": "988498101",
       "pct_of_fund": 0.72,
       "quantity": 341,
-      "market_value": 56022.89,
+      "market_value": 56513.93,
       "sector": "Consumer Discretionary",
       "industry": "Hotels, Restaurants & Leisure",
       "security_type": "DOMESTIC COMMON STOCK"
@@ -426,20 +426,9 @@
       "identifier": "12504L109",
       "pct_of_fund": 0.72,
       "quantity": 408,
-      "market_value": 55663.44,
+      "market_value": 56202.0,
       "sector": "Real Estate",
       "industry": "Real Estate Management & Development",
-      "security_type": "DOMESTIC COMMON STOCK"
-    },
-    {
-      "name": "MARTIN MARIETTA MATERIALS",
-      "ticker": "MLM",
-      "identifier": "573284106",
-      "pct_of_fund": 0.71,
-      "quantity": 101,
-      "market_value": 55492.43,
-      "sector": "Materials",
-      "industry": "Construction Materials",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
@@ -448,9 +437,20 @@
       "identifier": "751212101",
       "pct_of_fund": 0.71,
       "quantity": 147,
-      "market_value": 55321.98,
+      "market_value": 55723.29,
       "sector": "Consumer Discretionary",
       "industry": "Textiles, Apparel & Luxury Goods",
+      "security_type": "DOMESTIC COMMON STOCK"
+    },
+    {
+      "name": "TELEDYNE TECHNOLOGIES INC",
+      "ticker": "TDY",
+      "identifier": "879360105",
+      "pct_of_fund": 0.71,
+      "quantity": 83,
+      "market_value": 55605.02,
+      "sector": "Information Technology",
+      "industry": "Electronic Equipment, Instruments & Components",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
@@ -459,7 +459,7 @@
       "identifier": "169656105",
       "pct_of_fund": 0.71,
       "quantity": 1499,
-      "market_value": 55178.19,
+      "market_value": 55522.96,
       "sector": "Consumer Discretionary",
       "industry": "Hotels, Restaurants & Leisure",
       "security_type": "DOMESTIC COMMON STOCK"
@@ -468,44 +468,33 @@
       "name": "US FOODS HOLDING CORP",
       "ticker": "USFD",
       "identifier": "912008109",
-      "pct_of_fund": 0.71,
+      "pct_of_fund": 0.7,
       "quantity": 501,
-      "market_value": 55135.05,
+      "market_value": 55180.14,
       "sector": "Consumer Staples",
       "industry": "Consumer Staples Distribution & Retail",
-      "security_type": "DOMESTIC COMMON STOCK"
-    },
-    {
-      "name": "HOST HOTELS & RESORTS INC",
-      "ticker": "HST",
-      "identifier": "44107P104",
-      "pct_of_fund": 0.69,
-      "quantity": 2215,
-      "market_value": 53381.5,
-      "sector": "Real Estate",
-      "industry": "Hotel & Resort REITs",
-      "security_type": "REIT"
-    },
-    {
-      "name": "HILTON WORLDWIDE HOLDINGS",
-      "ticker": "HLT",
-      "identifier": "43300A203",
-      "pct_of_fund": 0.69,
-      "quantity": 152,
-      "market_value": 53374.8,
-      "sector": "Consumer Discretionary",
-      "industry": "Hotels, Restaurants & Leisure",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
       "name": "TECHNIPFMC PLC COMMON",
       "ticker": "FTI",
       "identifier": "G87110105",
-      "pct_of_fund": 0.68,
+      "pct_of_fund": 0.69,
       "quantity": 865,
-      "market_value": 53076.4,
+      "market_value": 53664.6,
       "sector": "Energy",
       "industry": "Energy Equipment & Services",
+      "security_type": "DOMESTIC COMMON STOCK"
+    },
+    {
+      "name": "HILTON WORLDWIDE HOLDINGS",
+      "ticker": "HLT",
+      "identifier": "43300A203",
+      "pct_of_fund": 0.68,
+      "quantity": 152,
+      "market_value": 53493.36,
+      "sector": "Consumer Discretionary",
+      "industry": "Hotels, Restaurants & Leisure",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
@@ -514,10 +503,21 @@
       "identifier": "65473P105",
       "pct_of_fund": 0.68,
       "quantity": 1235,
-      "market_value": 53043.25,
+      "market_value": 53327.3,
       "sector": "Utilities",
       "industry": "Multi-Utilities",
       "security_type": "DOMESTIC COMMON STOCK"
+    },
+    {
+      "name": "HOST HOTELS & RESORTS INC",
+      "ticker": "HST",
+      "identifier": "44107P104",
+      "pct_of_fund": 0.68,
+      "quantity": 2215,
+      "market_value": 53248.6,
+      "sector": "Real Estate",
+      "industry": "Hotel & Resort REITs",
+      "security_type": "REIT"
     },
     {
       "name": "SS&C TECHNOLOGIES",
@@ -525,7 +525,7 @@
       "identifier": "78467J100",
       "pct_of_fund": 0.68,
       "quantity": 655,
-      "market_value": 52976.4,
+      "market_value": 53002.6,
       "sector": "Industrials",
       "industry": "Professional Services",
       "security_type": "DOMESTIC COMMON STOCK"
@@ -536,7 +536,7 @@
       "identifier": "758849103",
       "pct_of_fund": 0.68,
       "quantity": 726,
-      "market_value": 52860.06,
+      "market_value": 52961.7,
       "sector": "Real Estate",
       "industry": "Retail REITs",
       "security_type": "REIT"
@@ -545,9 +545,9 @@
       "name": "MSCI INC COMMON STOCK USD",
       "ticker": "MSCI",
       "identifier": "55354G100",
-      "pct_of_fund": 0.68,
+      "pct_of_fund": 0.67,
       "quantity": 82,
-      "market_value": 52682.54,
+      "market_value": 52771.92,
       "sector": "Financials",
       "industry": "Capital Markets",
       "security_type": "DOMESTIC COMMON STOCK"
@@ -558,7 +558,7 @@
       "identifier": "29261A100",
       "pct_of_fund": 0.67,
       "quantity": 415,
-      "market_value": 52472.6,
+      "market_value": 52468.45,
       "sector": "Health Care",
       "industry": "Health Care Providers & Services",
       "security_type": "DOMESTIC COMMON STOCK"
@@ -569,7 +569,7 @@
       "identifier": "880770102",
       "pct_of_fund": 0.66,
       "quantity": 229,
-      "market_value": 51277.68,
+      "market_value": 51843.31,
       "sector": "Information Technology",
       "industry": "Semiconductors & Semiconductor Equipment",
       "security_type": "DOMESTIC COMMON STOCK"
@@ -580,7 +580,7 @@
       "identifier": "29362U104",
       "pct_of_fund": 0.65,
       "quantity": 350,
-      "market_value": 50652.0,
+      "market_value": 51177.0,
       "sector": "Information Technology",
       "industry": "Semiconductors & Semiconductor Equipment",
       "security_type": "DOMESTIC COMMON STOCK"
@@ -591,7 +591,7 @@
       "identifier": "92338C103",
       "pct_of_fund": 0.65,
       "quantity": 435,
-      "market_value": 50429.55,
+      "market_value": 50599.2,
       "sector": "Industrials",
       "industry": "Commercial Services & Supplies",
       "security_type": "DOMESTIC COMMON STOCK"
@@ -602,7 +602,7 @@
       "identifier": "05550J101",
       "pct_of_fund": 0.64,
       "quantity": 521,
-      "market_value": 50104.57,
+      "market_value": 50073.31,
       "sector": "Consumer Staples",
       "industry": "Consumer Staples Distribution & Retail",
       "security_type": "DOMESTIC COMMON STOCK"
@@ -613,7 +613,7 @@
       "identifier": "695156109",
       "pct_of_fund": 0.63,
       "quantity": 215,
-      "market_value": 48957.65,
+      "market_value": 49499.45,
       "sector": "Materials",
       "industry": "Containers & Packaging",
       "security_type": "DOMESTIC COMMON STOCK"
@@ -624,9 +624,20 @@
       "identifier": "49271V100",
       "pct_of_fund": 0.63,
       "quantity": 1487,
-      "market_value": 48788.47,
+      "market_value": 49308.92,
       "sector": "Consumer Staples",
       "industry": "Beverages",
+      "security_type": "DOMESTIC COMMON STOCK"
+    },
+    {
+      "name": "DEVON ENERGY CORP COMMON",
+      "ticker": "DVN",
+      "identifier": "25179M103",
+      "pct_of_fund": 0.62,
+      "quantity": 1131,
+      "market_value": 48474.66,
+      "sector": "Energy",
+      "industry": "Oil, Gas & Consumable Fuels",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
@@ -635,7 +646,7 @@
       "identifier": "45167R104",
       "pct_of_fund": 0.62,
       "quantity": 210,
-      "market_value": 48438.6,
+      "market_value": 48323.1,
       "sector": "Industrials",
       "industry": "Machinery",
       "security_type": "DOMESTIC COMMON STOCK"
@@ -646,20 +657,9 @@
       "identifier": "874054109",
       "pct_of_fund": 0.62,
       "quantity": 228,
-      "market_value": 48379.32,
+      "market_value": 48176.4,
       "sector": "Communication Services",
       "industry": "Entertainment",
-      "security_type": "DOMESTIC COMMON STOCK"
-    },
-    {
-      "name": "DEVON ENERGY CORP COMMON",
-      "ticker": "DVN",
-      "identifier": "25179M103",
-      "pct_of_fund": 0.62,
-      "quantity": 1131,
-      "market_value": 48338.94,
-      "sector": "Energy",
-      "industry": "Oil, Gas & Consumable Fuels",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
@@ -668,7 +668,7 @@
       "identifier": "320517105",
       "pct_of_fund": 0.6,
       "quantity": 2316,
-      "market_value": 46713.72,
+      "market_value": 47037.96,
       "sector": "Financials",
       "industry": "Commercial Banks",
       "security_type": "DOMESTIC COMMON STOCK"
@@ -679,43 +679,10 @@
       "identifier": "229663109",
       "pct_of_fund": 0.59,
       "quantity": 1054,
-      "market_value": 45996.56,
+      "market_value": 46376.0,
       "sector": "Real Estate",
       "industry": "Specialized REITs",
       "security_type": "REIT"
-    },
-    {
-      "name": "WILLIAMS COS INC/THE",
-      "ticker": "WMB",
-      "identifier": "969457100",
-      "pct_of_fund": 0.59,
-      "quantity": 623,
-      "market_value": 45834.11,
-      "sector": "Energy",
-      "industry": "Oil, Gas & Consumable Fuels",
-      "security_type": "DOMESTIC COMMON STOCK"
-    },
-    {
-      "name": "REGIONS FINANCIAL CORP",
-      "ticker": "RF",
-      "identifier": "7591EP100",
-      "pct_of_fund": 0.59,
-      "quantity": 1893,
-      "market_value": 45753.81,
-      "sector": "Financials",
-      "industry": "Commercial Banks",
-      "security_type": "DOMESTIC COMMON STOCK"
-    },
-    {
-      "name": "AMERICAN WATER WORKS CO",
-      "ticker": "AWK",
-      "identifier": "030420103",
-      "pct_of_fund": 0.59,
-      "quantity": 298,
-      "market_value": 45665.52,
-      "sector": "Utilities",
-      "industry": "Water Utilities",
-      "security_type": "DOMESTIC COMMON STOCK"
     },
     {
       "name": "VIVMARK RESIDENTIAL REIT",
@@ -723,20 +690,53 @@
       "identifier": "29476L107",
       "pct_of_fund": 0.59,
       "quantity": 684,
-      "market_value": 45629.64,
+      "market_value": 46211.04,
       "sector": "Real Estate",
       "industry": "Residential REITs",
       "security_type": "REIT"
     },
     {
+      "name": "REGIONS FINANCIAL CORP",
+      "ticker": "RF",
+      "identifier": "7591EP100",
+      "pct_of_fund": 0.59,
+      "quantity": 1893,
+      "market_value": 46075.62,
+      "sector": "Financials",
+      "industry": "Commercial Banks",
+      "security_type": "DOMESTIC COMMON STOCK"
+    },
+    {
       "name": "HOWMET AEROSPACE INC",
       "ticker": "HWM",
       "identifier": "443201108",
-      "pct_of_fund": 0.58,
+      "pct_of_fund": 0.59,
       "quantity": 186,
-      "market_value": 45363.54,
+      "market_value": 46055.46,
       "sector": "Industrials",
       "industry": "Aerospace & Defense",
+      "security_type": "DOMESTIC COMMON STOCK"
+    },
+    {
+      "name": "WILLIAMS COS INC/THE",
+      "ticker": "WMB",
+      "identifier": "969457100",
+      "pct_of_fund": 0.59,
+      "quantity": 623,
+      "market_value": 45996.09,
+      "sector": "Energy",
+      "industry": "Oil, Gas & Consumable Fuels",
+      "security_type": "DOMESTIC COMMON STOCK"
+    },
+    {
+      "name": "AMERICAN WATER WORKS CO",
+      "ticker": "AWK",
+      "identifier": "030420103",
+      "pct_of_fund": 0.58,
+      "quantity": 298,
+      "market_value": 45379.44,
+      "sector": "Utilities",
+      "industry": "Water Utilities",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
@@ -745,9 +745,20 @@
       "identifier": "665859104",
       "pct_of_fund": 0.58,
       "quantity": 290,
-      "market_value": 44868.8,
+      "market_value": 45164.6,
       "sector": "Financials",
       "industry": "Capital Markets",
+      "security_type": "DOMESTIC COMMON STOCK"
+    },
+    {
+      "name": "COMFORT SYSTEMS USA INC",
+      "ticker": "FIX",
+      "identifier": "199908104",
+      "pct_of_fund": 0.57,
+      "quantity": 37,
+      "market_value": 44691.56,
+      "sector": "Industrials",
+      "industry": "Construction & Engineering",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
@@ -756,20 +767,9 @@
       "identifier": "955306105",
       "pct_of_fund": 0.57,
       "quantity": 117,
-      "market_value": 44303.22,
+      "market_value": 44324.28,
       "sector": "Health Care",
       "industry": "Life Sciences Tools & Services",
-      "security_type": "DOMESTIC COMMON STOCK"
-    },
-    {
-      "name": "DIAMONDBACK ENERGY INC",
-      "ticker": "FANG",
-      "identifier": "25278X109",
-      "pct_of_fund": 0.57,
-      "quantity": 255,
-      "market_value": 44127.75,
-      "sector": "Energy",
-      "industry": "Oil, Gas & Consumable Fuels",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
@@ -778,31 +778,20 @@
       "identifier": "631103108",
       "pct_of_fund": 0.56,
       "quantity": 386,
-      "market_value": 43919.08,
+      "market_value": 44096.64,
       "sector": "Financials",
       "industry": "Capital Markets",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
-      "name": "VISTRA CORP COMMON STOCK",
-      "ticker": "VST",
-      "identifier": "92840M102",
+      "name": "ON SEMICONDUCTOR CORP",
+      "ticker": "ON",
+      "identifier": "682189105",
       "pct_of_fund": 0.56,
-      "quantity": 295,
-      "market_value": 43724.9,
-      "sector": "Utilities",
-      "industry": "Independent Power Producers & Energy Traders",
-      "security_type": "DOMESTIC COMMON STOCK"
-    },
-    {
-      "name": "CORPAY INC",
-      "ticker": "CPAY",
-      "identifier": "219948106",
-      "pct_of_fund": 0.56,
-      "quantity": 94,
-      "market_value": 43625.4,
-      "sector": "Financials",
-      "industry": "Financial Services",
+      "quantity": 635,
+      "market_value": 44018.2,
+      "sector": "Information Technology",
+      "industry": "Semiconductors & Semiconductor Equipment",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
@@ -811,20 +800,9 @@
       "identifier": "G0750C108",
       "pct_of_fund": 0.56,
       "quantity": 1167,
-      "market_value": 43622.46,
+      "market_value": 43984.23,
       "sector": "Materials",
       "industry": "Chemicals",
-      "security_type": "DOMESTIC COMMON STOCK"
-    },
-    {
-      "name": "COMFORT SYSTEMS USA INC",
-      "ticker": "FIX",
-      "identifier": "199908104",
-      "pct_of_fund": 0.56,
-      "quantity": 37,
-      "market_value": 43405.07,
-      "sector": "Industrials",
-      "industry": "Construction & Engineering",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
@@ -833,20 +811,42 @@
       "identifier": "277276101",
       "pct_of_fund": 0.56,
       "quantity": 218,
-      "market_value": 43244.66,
+      "market_value": 43968.42,
       "sector": "Real Estate",
       "industry": "Industrial REITs",
       "security_type": "REIT"
     },
     {
-      "name": "ON SEMICONDUCTOR CORP",
-      "ticker": "ON",
-      "identifier": "682189105",
+      "name": "DIAMONDBACK ENERGY INC",
+      "ticker": "FANG",
+      "identifier": "25278X109",
       "pct_of_fund": 0.56,
-      "quantity": 635,
-      "market_value": 43218.1,
-      "sector": "Information Technology",
-      "industry": "Semiconductors & Semiconductor Equipment",
+      "quantity": 255,
+      "market_value": 43905.9,
+      "sector": "Energy",
+      "industry": "Oil, Gas & Consumable Fuels",
+      "security_type": "DOMESTIC COMMON STOCK"
+    },
+    {
+      "name": "CORPAY INC",
+      "ticker": "CPAY",
+      "identifier": "219948106",
+      "pct_of_fund": 0.56,
+      "quantity": 94,
+      "market_value": 43792.72,
+      "sector": "Financials",
+      "industry": "Financial Services",
+      "security_type": "DOMESTIC COMMON STOCK"
+    },
+    {
+      "name": "VISTRA CORP COMMON STOCK",
+      "ticker": "VST",
+      "identifier": "92840M102",
+      "pct_of_fund": 0.56,
+      "quantity": 295,
+      "market_value": 43636.4,
+      "sector": "Utilities",
+      "industry": "Independent Power Producers & Energy Traders",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
@@ -855,7 +855,7 @@
       "identifier": "05722G100",
       "pct_of_fund": 0.55,
       "quantity": 899,
-      "market_value": 42927.25,
+      "market_value": 43403.72,
       "sector": "Energy",
       "industry": "Energy Equipment & Services",
       "security_type": "DOMESTIC COMMON STOCK"
@@ -866,7 +866,7 @@
       "identifier": "78410G104",
       "pct_of_fund": 0.55,
       "quantity": 226,
-      "market_value": 42759.2,
+      "market_value": 42725.3,
       "sector": "Real Estate",
       "industry": "Specialized REITs",
       "security_type": "REIT"
@@ -875,11 +875,22 @@
       "name": "L3HARRIS TECHNOLOGIES INC",
       "ticker": "LHX",
       "identifier": "502431109",
-      "pct_of_fund": 0.55,
+      "pct_of_fund": 0.54,
       "quantity": 155,
-      "market_value": 42594.0,
+      "market_value": 42533.55,
       "sector": "Industrials",
       "industry": "Aerospace & Defense",
+      "security_type": "DOMESTIC COMMON STOCK"
+    },
+    {
+      "name": "QUANTA SERVICES INC",
+      "ticker": "PWR",
+      "identifier": "74762E102",
+      "pct_of_fund": 0.53,
+      "quantity": 62,
+      "market_value": 41220.7,
+      "sector": "Industrials",
+      "industry": "Construction & Engineering",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
@@ -888,20 +899,9 @@
       "identifier": "36266G107",
       "pct_of_fund": 0.53,
       "quantity": 521,
-      "market_value": 40919.34,
+      "market_value": 41190.26,
       "sector": "Health Care",
       "industry": "Health Care Equipment & Supplies",
-      "security_type": "DOMESTIC COMMON STOCK"
-    },
-    {
-      "name": "QUANTA SERVICES INC",
-      "ticker": "PWR",
-      "identifier": "74762E102",
-      "pct_of_fund": 0.52,
-      "quantity": 62,
-      "market_value": 40749.5,
-      "sector": "Industrials",
-      "industry": "Construction & Engineering",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
@@ -910,9 +910,20 @@
       "identifier": "778296103",
       "pct_of_fund": 0.52,
       "quantity": 209,
-      "market_value": 40667.22,
+      "market_value": 40997.44,
       "sector": "Consumer Discretionary",
       "industry": "Specialty Retail",
+      "security_type": "DOMESTIC COMMON STOCK"
+    },
+    {
+      "name": "ZEBRA TECHNOLOGIES CORP",
+      "ticker": "ZBRA",
+      "identifier": "989207105",
+      "pct_of_fund": 0.52,
+      "quantity": 125,
+      "market_value": 40586.25,
+      "sector": "Information Technology",
+      "industry": "Electronic Equipment, Instruments & Components",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
@@ -921,7 +932,7 @@
       "identifier": "501044101",
       "pct_of_fund": 0.52,
       "quantity": 594,
-      "market_value": 40528.62,
+      "market_value": 40558.32,
       "sector": "Consumer Staples",
       "industry": "Consumer Staples Distribution & Retail",
       "security_type": "DOMESTIC COMMON STOCK"
@@ -932,31 +943,9 @@
       "identifier": "457669307",
       "pct_of_fund": 0.52,
       "quantity": 238,
-      "market_value": 40476.66,
+      "market_value": 40424.3,
       "sector": "Health Care",
       "industry": "Biotechnology",
-      "security_type": "DOMESTIC COMMON STOCK"
-    },
-    {
-      "name": "ZEBRA TECHNOLOGIES CORP",
-      "ticker": "ZBRA",
-      "identifier": "989207105",
-      "pct_of_fund": 0.52,
-      "quantity": 125,
-      "market_value": 40298.75,
-      "sector": "Information Technology",
-      "industry": "Electronic Equipment, Instruments & Components",
-      "security_type": "DOMESTIC COMMON STOCK"
-    },
-    {
-      "name": "AUTODESK INC COMMON STOCK",
-      "ticker": "ADSK",
-      "identifier": "052769106",
-      "pct_of_fund": 0.51,
-      "quantity": 180,
-      "market_value": 39621.6,
-      "sector": "Information Technology",
-      "industry": "Software",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
@@ -965,9 +954,20 @@
       "identifier": "681919106",
       "pct_of_fund": 0.5,
       "quantity": 437,
-      "market_value": 38919.22,
+      "market_value": 39120.24,
       "sector": "Communication Services",
       "industry": "Media",
+      "security_type": "DOMESTIC COMMON STOCK"
+    },
+    {
+      "name": "AUTODESK INC COMMON STOCK",
+      "ticker": "ADSK",
+      "identifier": "052769106",
+      "pct_of_fund": 0.5,
+      "quantity": 180,
+      "market_value": 38844.0,
+      "sector": "Information Technology",
+      "industry": "Software",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
@@ -976,20 +976,9 @@
       "identifier": "345370860",
       "pct_of_fund": 0.5,
       "quantity": 3083,
-      "market_value": 38599.16,
+      "market_value": 38814.97,
       "sector": "Consumer Discretionary",
       "industry": "Automobiles",
-      "security_type": "DOMESTIC COMMON STOCK"
-    },
-    {
-      "name": "COGNIZANT TECHNOLOGY",
-      "ticker": "CTSH",
-      "identifier": "192446102",
-      "pct_of_fund": 0.49,
-      "quantity": 631,
-      "market_value": 37891.55,
-      "sector": "Information Technology",
-      "industry": "IT Services",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
@@ -998,7 +987,7 @@
       "identifier": "058498106",
       "pct_of_fund": 0.49,
       "quantity": 598,
-      "market_value": 37865.36,
+      "market_value": 38260.04,
       "sector": "Materials",
       "industry": "Containers & Packaging",
       "security_type": "DOMESTIC COMMON STOCK"
@@ -1009,18 +998,29 @@
       "identifier": "23345M107",
       "pct_of_fund": 0.48,
       "quantity": 299,
-      "market_value": 37114.87,
+      "market_value": 37793.6,
       "sector": "Energy",
       "industry": "Oil, Gas & Consumable Fuels",
+      "security_type": "DOMESTIC COMMON STOCK"
+    },
+    {
+      "name": "COGNIZANT TECHNOLOGY",
+      "ticker": "CTSH",
+      "identifier": "192446102",
+      "pct_of_fund": 0.48,
+      "quantity": 631,
+      "market_value": 37683.32,
+      "sector": "Information Technology",
+      "industry": "IT Services",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
       "name": "JABIL INC COMMON STOCK",
       "ticker": "JBL",
       "identifier": "466313103",
-      "pct_of_fund": 0.47,
+      "pct_of_fund": 0.48,
       "quantity": 123,
-      "market_value": 36720.42,
+      "market_value": 37225.95,
       "sector": "Information Technology",
       "industry": "Electronic Equipment, Instruments & Components",
       "security_type": "DOMESTIC COMMON STOCK"
@@ -1031,7 +1031,7 @@
       "identifier": "889478103",
       "pct_of_fund": 0.47,
       "quantity": 280,
-      "market_value": 36444.8,
+      "market_value": 36537.2,
       "sector": "Consumer Discretionary",
       "industry": "Household Durables",
       "security_type": "DOMESTIC COMMON STOCK"
@@ -1042,9 +1042,20 @@
       "identifier": "538034109",
       "pct_of_fund": 0.46,
       "quantity": 183,
-      "market_value": 35573.37,
+      "market_value": 35847.87,
       "sector": "Communication Services",
       "industry": "Entertainment",
+      "security_type": "DOMESTIC COMMON STOCK"
+    },
+    {
+      "name": "CARLISLE COS INC COMMON",
+      "ticker": "CSL",
+      "identifier": "142339100",
+      "pct_of_fund": 0.46,
+      "quantity": 89,
+      "market_value": 35764.65,
+      "sector": "Industrials",
+      "industry": "Building Products",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
@@ -1053,20 +1064,9 @@
       "identifier": "31946M103",
       "pct_of_fund": 0.45,
       "quantity": 18,
-      "market_value": 35265.42,
+      "market_value": 35465.58,
       "sector": "Financials",
       "industry": "Commercial Banks",
-      "security_type": "DOMESTIC COMMON STOCK"
-    },
-    {
-      "name": "CARLISLE COS INC COMMON",
-      "ticker": "CSL",
-      "identifier": "142339100",
-      "pct_of_fund": 0.45,
-      "quantity": 89,
-      "market_value": 35162.12,
-      "sector": "Industrials",
-      "industry": "Building Products",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
@@ -1075,20 +1075,9 @@
       "identifier": "171779309",
       "pct_of_fund": 0.45,
       "quantity": 129,
-      "market_value": 35082.84,
+      "market_value": 35395.02,
       "sector": "Information Technology",
       "industry": "Communications Equipment",
-      "security_type": "DOMESTIC COMMON STOCK"
-    },
-    {
-      "name": "BURLINGTON STORES INC",
-      "ticker": "BURL",
-      "identifier": "122017106",
-      "pct_of_fund": 0.45,
-      "quantity": 158,
-      "market_value": 35061.78,
-      "sector": "Consumer Discretionary",
-      "industry": "Specialty Retail",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
@@ -1097,20 +1086,20 @@
       "identifier": "427866108",
       "pct_of_fund": 0.45,
       "quantity": 205,
-      "market_value": 34841.8,
+      "market_value": 35260.0,
       "sector": "Consumer Staples",
       "industry": "Food Products",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
-      "name": "CAPITAL ONE FINANCIAL",
-      "ticker": "COF",
-      "identifier": "14040H105",
-      "pct_of_fund": 0.44,
-      "quantity": 203,
-      "market_value": 34485.64,
-      "sector": "Financials",
-      "industry": "Consumer Finance",
+      "name": "BURLINGTON STORES INC",
+      "ticker": "BURL",
+      "identifier": "122017106",
+      "pct_of_fund": 0.45,
+      "quantity": 158,
+      "market_value": 34982.78,
+      "sector": "Consumer Discretionary",
+      "industry": "Specialty Retail",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
@@ -1119,42 +1108,31 @@
       "identifier": "858119100",
       "pct_of_fund": 0.44,
       "quantity": 156,
-      "market_value": 34140.6,
+      "market_value": 34692.84,
       "sector": "Materials",
       "industry": "Metals & Mining",
+      "security_type": "DOMESTIC COMMON STOCK"
+    },
+    {
+      "name": "CAPITAL ONE FINANCIAL",
+      "ticker": "COF",
+      "identifier": "14040H105",
+      "pct_of_fund": 0.44,
+      "quantity": 203,
+      "market_value": 34678.49,
+      "sector": "Financials",
+      "industry": "Consumer Finance",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
       "name": "VEEVA SYSTEMS INC COMMON",
       "ticker": "VEEV",
       "identifier": "922475108",
-      "pct_of_fund": 0.44,
+      "pct_of_fund": 0.43,
       "quantity": 125,
-      "market_value": 34127.5,
+      "market_value": 34033.75,
       "sector": "Health Care",
       "industry": "Health Care Technology",
-      "security_type": "DOMESTIC COMMON STOCK"
-    },
-    {
-      "name": "EXPEDIA GROUP INC COMMON",
-      "ticker": "EXPE",
-      "identifier": "30212P303",
-      "pct_of_fund": 0.43,
-      "quantity": 140,
-      "market_value": 33483.8,
-      "sector": "Consumer Discretionary",
-      "industry": "Hotels, Restaurants & Leisure",
-      "security_type": "DOMESTIC COMMON STOCK"
-    },
-    {
-      "name": "ACUITY INC COMMON STOCK",
-      "ticker": "AYI",
-      "identifier": "00508Y102",
-      "pct_of_fund": 0.43,
-      "quantity": 108,
-      "market_value": 33427.08,
-      "sector": "Industrials",
-      "industry": "Electrical Equipment",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
@@ -1163,42 +1141,86 @@
       "identifier": "595017104",
       "pct_of_fund": 0.43,
       "quantity": 504,
-      "market_value": 33334.56,
+      "market_value": 33689.88,
       "sector": "Information Technology",
       "industry": "Semiconductors & Semiconductor Equipment",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
-      "name": "SNOWFLAKE INC COMMON",
-      "ticker": "SNOW",
-      "identifier": "833445109",
+      "name": "ACUITY INC COMMON STOCK",
+      "ticker": "AYI",
+      "identifier": "00508Y102",
       "pct_of_fund": 0.43,
-      "quantity": 113,
-      "market_value": 33288.67,
-      "sector": "Information Technology",
-      "industry": "IT Services",
-      "security_type": "DOMESTIC COMMON STOCK"
-    },
-    {
-      "name": "ELEMENT SOLUTIONS INC",
-      "ticker": "ESI",
-      "identifier": "28618M106",
-      "pct_of_fund": 0.42,
-      "quantity": 1048,
-      "market_value": 33032.96,
-      "sector": "Materials",
-      "industry": "Chemicals",
+      "quantity": 108,
+      "market_value": 33634.44,
+      "sector": "Industrials",
+      "industry": "Electrical Equipment",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
       "name": "SAIA INC COMMON STOCK USD",
       "ticker": "SAIA",
       "identifier": "78709Y105",
-      "pct_of_fund": 0.42,
+      "pct_of_fund": 0.43,
       "quantity": 104,
-      "market_value": 32689.28,
+      "market_value": 33425.6,
       "sector": "Industrials",
       "industry": "Ground Transportation",
+      "security_type": "DOMESTIC COMMON STOCK"
+    },
+    {
+      "name": "ELEMENT SOLUTIONS INC",
+      "ticker": "ESI",
+      "identifier": "28618M106",
+      "pct_of_fund": 0.43,
+      "quantity": 1048,
+      "market_value": 33336.88,
+      "sector": "Materials",
+      "industry": "Chemicals",
+      "security_type": "DOMESTIC COMMON STOCK"
+    },
+    {
+      "name": "SNOWFLAKE INC COMMON",
+      "ticker": "SNOW",
+      "identifier": "833445109",
+      "pct_of_fund": 0.42,
+      "quantity": 113,
+      "market_value": 33103.35,
+      "sector": "Information Technology",
+      "industry": "IT Services",
+      "security_type": "DOMESTIC COMMON STOCK"
+    },
+    {
+      "name": "REVOLUTION MEDICINES INC",
+      "ticker": "RVMD",
+      "identifier": "76155X100",
+      "pct_of_fund": 0.42,
+      "quantity": 179,
+      "market_value": 32808.91,
+      "sector": "Health Care",
+      "industry": "Biotechnology",
+      "security_type": "DOMESTIC COMMON STOCK"
+    },
+    {
+      "name": "EXPEDIA GROUP INC COMMON",
+      "ticker": "EXPE",
+      "identifier": "30212P303",
+      "pct_of_fund": 0.42,
+      "quantity": 140,
+      "market_value": 32631.2,
+      "sector": "Consumer Discretionary",
+      "industry": "Hotels, Restaurants & Leisure",
+      "security_type": "DOMESTIC COMMON STOCK"
+    },
+    {
+      "name": "TEXTRON INC COMMON STOCK",
+      "ticker": "TXT",
+      "identifier": "883203101",
+      "pct_of_fund": 0.42,
+      "quantity": 395,
+      "market_value": 32544.05,
+      "sector": "Industrials",
+      "industry": "Aerospace & Defense",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
@@ -1207,7 +1229,7 @@
       "identifier": "03990B101",
       "pct_of_fund": 0.41,
       "quantity": 248,
-      "market_value": 32292.08,
+      "market_value": 32411.12,
       "sector": "Financials",
       "industry": "Capital Markets",
       "security_type": "DOMESTIC COMMON STOCK"
@@ -1218,20 +1240,9 @@
       "identifier": "98980L101",
       "pct_of_fund": 0.41,
       "quantity": 365,
-      "market_value": 32057.95,
+      "market_value": 32276.95,
       "sector": "Information Technology",
       "industry": "Software",
-      "security_type": "DOMESTIC COMMON STOCK"
-    },
-    {
-      "name": "TEXTRON INC COMMON STOCK",
-      "ticker": "TXT",
-      "identifier": "883203101",
-      "pct_of_fund": 0.41,
-      "quantity": 395,
-      "market_value": 32042.4,
-      "sector": "Industrials",
-      "industry": "Aerospace & Defense",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
@@ -1240,7 +1251,7 @@
       "identifier": "038336103",
       "pct_of_fund": 0.41,
       "quantity": 238,
-      "market_value": 31884.86,
+      "market_value": 32191.88,
       "sector": "Materials",
       "industry": "Containers & Packaging",
       "security_type": "DOMESTIC COMMON STOCK"
@@ -1251,7 +1262,7 @@
       "identifier": "90138F102",
       "pct_of_fund": 0.41,
       "quantity": 182,
-      "market_value": 31873.66,
+      "market_value": 31722.6,
       "sector": "Information Technology",
       "industry": "IT Services",
       "security_type": "DOMESTIC COMMON STOCK"
@@ -1260,22 +1271,11 @@
       "name": "MANHATTAN ASSOCIATES INC",
       "ticker": "MANH",
       "identifier": "562750109",
-      "pct_of_fund": 0.41,
+      "pct_of_fund": 0.4,
       "quantity": 137,
-      "market_value": 31860.72,
+      "market_value": 31112.7,
       "sector": "Information Technology",
       "industry": "Software",
-      "security_type": "DOMESTIC COMMON STOCK"
-    },
-    {
-      "name": "REVOLUTION MEDICINES INC",
-      "ticker": "RVMD",
-      "identifier": "76155X100",
-      "pct_of_fund": 0.4,
-      "quantity": 179,
-      "market_value": 31398.39,
-      "sector": "Health Care",
-      "industry": "Biotechnology",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
@@ -1284,7 +1284,7 @@
       "identifier": "45073V108",
       "pct_of_fund": 0.39,
       "quantity": 131,
-      "market_value": 30044.85,
+      "market_value": 30160.13,
       "sector": "Industrials",
       "industry": "Machinery",
       "security_type": "DOMESTIC COMMON STOCK"
@@ -1295,21 +1295,10 @@
       "identifier": "42250P103",
       "pct_of_fund": 0.38,
       "quantity": 1441,
-      "market_value": 29511.68,
+      "market_value": 29785.47,
       "sector": "Real Estate",
       "industry": "Health Care REITs",
       "security_type": "REIT"
-    },
-    {
-      "name": "CHURCH & DWIGHT CO INC",
-      "ticker": "CHD",
-      "identifier": "171340102",
-      "pct_of_fund": 0.37,
-      "quantity": 264,
-      "market_value": 28947.6,
-      "sector": "Consumer Staples",
-      "industry": "Household Products",
-      "security_type": "DOMESTIC COMMON STOCK"
     },
     {
       "name": "ZIMMER BIOMET HOLDINGS",
@@ -1317,20 +1306,20 @@
       "identifier": "98956P102",
       "pct_of_fund": 0.37,
       "quantity": 275,
-      "market_value": 28520.25,
+      "market_value": 29158.25,
       "sector": "Health Care",
       "industry": "Health Care Equipment & Supplies",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
-      "name": "ARTHUR J GALLAGHER & CO",
-      "ticker": "AJG",
-      "identifier": "363576109",
-      "pct_of_fund": 0.36,
-      "quantity": 100,
-      "market_value": 28072.0,
-      "sector": "Financials",
-      "industry": "Insurance",
+      "name": "CHURCH & DWIGHT CO INC",
+      "ticker": "CHD",
+      "identifier": "171340102",
+      "pct_of_fund": 0.37,
+      "quantity": 264,
+      "market_value": 29090.16,
+      "sector": "Consumer Staples",
+      "industry": "Household Products",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
@@ -1339,9 +1328,20 @@
       "identifier": "34964C106",
       "pct_of_fund": 0.36,
       "quantity": 622,
-      "market_value": 27921.58,
+      "market_value": 28313.44,
       "sector": "Industrials",
       "industry": "Building Products",
+      "security_type": "DOMESTIC COMMON STOCK"
+    },
+    {
+      "name": "ARTHUR J GALLAGHER & CO",
+      "ticker": "AJG",
+      "identifier": "363576109",
+      "pct_of_fund": 0.36,
+      "quantity": 100,
+      "market_value": 28268.0,
+      "sector": "Financials",
+      "industry": "Insurance",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
@@ -1350,7 +1350,7 @@
       "identifier": "552848103",
       "pct_of_fund": 0.36,
       "quantity": 1061,
-      "market_value": 27893.69,
+      "market_value": 27819.42,
       "sector": "Financials",
       "industry": "Financial Services",
       "security_type": "DOMESTIC COMMON STOCK"
@@ -1359,9 +1359,9 @@
       "name": "LEIDOS HOLDINGS INC",
       "ticker": "LDOS",
       "identifier": "525327102",
-      "pct_of_fund": 0.36,
+      "pct_of_fund": 0.35,
       "quantity": 199,
-      "market_value": 27792.34,
+      "market_value": 27748.56,
       "sector": "Industrials",
       "industry": "Professional Services",
       "security_type": "DOMESTIC COMMON STOCK"
@@ -1370,7 +1370,7 @@
       "name": "COLLATERAL USD",
       "ticker": "",
       "identifier": "CCC",
-      "pct_of_fund": 0.35,
+      "pct_of_fund": 0.34,
       "quantity": 27000,
       "market_value": 27000.0,
       "sector": "",
@@ -1378,15 +1378,15 @@
       "security_type": "CURRENCIES"
     },
     {
-      "name": "EQT CORP COMMON STOCK USD",
-      "ticker": "EQT",
-      "identifier": "26884L109",
+      "name": "MID-AMERICA APARTMENT",
+      "ticker": "MAA",
+      "identifier": "59522J103",
       "pct_of_fund": 0.34,
-      "quantity": 553,
-      "market_value": 26765.2,
-      "sector": "Energy",
-      "industry": "Oil, Gas & Consumable Fuels",
-      "security_type": "DOMESTIC COMMON STOCK"
+      "quantity": 221,
+      "market_value": 26824.98,
+      "sector": "Real Estate",
+      "industry": "Residential REITs",
+      "security_type": "REIT"
     },
     {
       "name": "ROBINHOOD MARKETS INC",
@@ -1394,42 +1394,42 @@
       "identifier": "770700102",
       "pct_of_fund": 0.34,
       "quantity": 353,
-      "market_value": 26584.43,
+      "market_value": 26743.28,
       "sector": "Financials",
       "industry": "Capital Markets",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
-      "name": "MID-AMERICA APARTMENT",
-      "ticker": "MAA",
-      "identifier": "59522J103",
+      "name": "EQT CORP COMMON STOCK USD",
+      "ticker": "EQT",
+      "identifier": "26884L109",
       "pct_of_fund": 0.34,
-      "quantity": 221,
-      "market_value": 26453.7,
-      "sector": "Real Estate",
-      "industry": "Residential REITs",
-      "security_type": "REIT"
-    },
-    {
-      "name": "TYLER TECHNOLOGIES INC",
-      "ticker": "TYL",
-      "identifier": "902252105",
-      "pct_of_fund": 0.34,
-      "quantity": 64,
-      "market_value": 26138.24,
-      "sector": "Information Technology",
-      "industry": "Software",
+      "quantity": 553,
+      "market_value": 26676.72,
+      "sector": "Energy",
+      "industry": "Oil, Gas & Consumable Fuels",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
       "name": "CORE & MAIN INC COMMON",
       "ticker": "CNM",
       "identifier": "21874C102",
-      "pct_of_fund": 0.33,
+      "pct_of_fund": 0.34,
       "quantity": 692,
-      "market_value": 25832.36,
+      "market_value": 26572.8,
       "sector": "Industrials",
       "industry": "Trading Companies & Distributors",
+      "security_type": "DOMESTIC COMMON STOCK"
+    },
+    {
+      "name": "AFFIRM HOLDINGS INC",
+      "ticker": "AFRM",
+      "identifier": "00827B106",
+      "pct_of_fund": 0.34,
+      "quantity": 382,
+      "market_value": 26354.18,
+      "sector": "Financials",
+      "industry": "Financial Services",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
@@ -1438,31 +1438,20 @@
       "identifier": "773121108",
       "pct_of_fund": 0.33,
       "quantity": 457,
-      "market_value": 25701.68,
+      "market_value": 26229.52,
       "sector": "Industrials",
       "industry": "Aerospace & Defense",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
-      "name": "FIDELITY NATIONAL",
-      "ticker": "FIS",
-      "identifier": "31620M106",
+      "name": "TYLER TECHNOLOGIES INC",
+      "ticker": "TYL",
+      "identifier": "902252105",
       "pct_of_fund": 0.33,
-      "quantity": 1042,
-      "market_value": 25581.1,
-      "sector": "Financials",
-      "industry": "Financial Services",
-      "security_type": "DOMESTIC COMMON STOCK"
-    },
-    {
-      "name": "AFFIRM HOLDINGS INC",
-      "ticker": "AFRM",
-      "identifier": "00827B106",
-      "pct_of_fund": 0.33,
-      "quantity": 382,
-      "market_value": 25456.48,
-      "sector": "Financials",
-      "industry": "Financial Services",
+      "quantity": 64,
+      "market_value": 25927.04,
+      "sector": "Information Technology",
+      "industry": "Software",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
@@ -1471,18 +1460,40 @@
       "identifier": "615394202",
       "pct_of_fund": 0.33,
       "quantity": 75,
-      "market_value": 25345.5,
+      "market_value": 25680.75,
       "sector": "Industrials",
       "industry": "Aerospace & Defense",
+      "security_type": "DOMESTIC COMMON STOCK"
+    },
+    {
+      "name": "NEUROCRINE BIOSCIENCES",
+      "ticker": "NBIX",
+      "identifier": "64125C109",
+      "pct_of_fund": 0.33,
+      "quantity": 155,
+      "market_value": 25635.45,
+      "sector": "Health Care",
+      "industry": "Biotechnology",
+      "security_type": "DOMESTIC COMMON STOCK"
+    },
+    {
+      "name": "FIDELITY NATIONAL",
+      "ticker": "FIS",
+      "identifier": "31620M106",
+      "pct_of_fund": 0.33,
+      "quantity": 1042,
+      "market_value": 25633.2,
+      "sector": "Financials",
+      "industry": "Financial Services",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
       "name": "EAGLE MATERIALS INC",
       "ticker": "EXP",
       "identifier": "26969P108",
-      "pct_of_fund": 0.32,
+      "pct_of_fund": 0.33,
       "quantity": 150,
-      "market_value": 25090.5,
+      "market_value": 25497.0,
       "sector": "Materials",
       "industry": "Construction Materials",
       "security_type": "DOMESTIC COMMON STOCK"
@@ -1493,18 +1504,29 @@
       "identifier": "902494103",
       "pct_of_fund": 0.32,
       "quantity": 403,
-      "market_value": 25086.75,
+      "market_value": 25429.3,
       "sector": "Consumer Staples",
       "industry": "Food Products",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
-      "name": "NEUROCRINE BIOSCIENCES",
-      "ticker": "NBIX",
-      "identifier": "64125C109",
+      "name": "WEYERHAEUSER CO REIT USD",
+      "ticker": "WY",
+      "identifier": "962166104",
       "pct_of_fund": 0.32,
-      "quantity": 155,
-      "market_value": 25085.2,
+      "quantity": 1297,
+      "market_value": 24915.37,
+      "sector": "Real Estate",
+      "industry": "Specialized REITs",
+      "security_type": "REIT"
+    },
+    {
+      "name": "ALNYLAM PHARMACEUTICALS",
+      "ticker": "ALNY",
+      "identifier": "02043Q107",
+      "pct_of_fund": 0.32,
+      "quantity": 143,
+      "market_value": 24701.82,
       "sector": "Health Care",
       "industry": "Biotechnology",
       "security_type": "DOMESTIC COMMON STOCK"
@@ -1513,34 +1535,23 @@
       "name": "MASCO CORP COMMON STOCK",
       "ticker": "MAS",
       "identifier": "574599106",
-      "pct_of_fund": 0.32,
+      "pct_of_fund": 0.31,
       "quantity": 317,
-      "market_value": 24561.16,
+      "market_value": 24462.89,
       "sector": "Industrials",
       "industry": "Building Products",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
-      "name": "ALNYLAM PHARMACEUTICALS",
-      "ticker": "ALNY",
-      "identifier": "02043Q107",
-      "pct_of_fund": 0.32,
-      "quantity": 143,
-      "market_value": 24541.66,
-      "sector": "Health Care",
-      "industry": "Biotechnology",
-      "security_type": "DOMESTIC COMMON STOCK"
-    },
-    {
-      "name": "WEYERHAEUSER CO REIT USD",
-      "ticker": "WY",
-      "identifier": "962166104",
+      "name": "CUMMINS INC COMMON STOCK",
+      "ticker": "CMI",
+      "identifier": "231021106",
       "pct_of_fund": 0.31,
-      "quantity": 1297,
-      "market_value": 24474.39,
-      "sector": "Real Estate",
-      "industry": "Specialized REITs",
-      "security_type": "REIT"
+      "quantity": 53,
+      "market_value": 23971.37,
+      "sector": "Industrials",
+      "industry": "Machinery",
+      "security_type": "DOMESTIC COMMON STOCK"
     },
     {
       "name": "RLI CORP COMMON STOCK USD",
@@ -1548,20 +1559,9 @@
       "identifier": "749607107",
       "pct_of_fund": 0.31,
       "quantity": 390,
-      "market_value": 23988.9,
+      "market_value": 23961.6,
       "sector": "Financials",
       "industry": "Insurance",
-      "security_type": "DOMESTIC COMMON STOCK"
-    },
-    {
-      "name": "CUMMINS INC COMMON STOCK",
-      "ticker": "CMI",
-      "identifier": "231021106",
-      "pct_of_fund": 0.3,
-      "quantity": 53,
-      "market_value": 23546.31,
-      "sector": "Industrials",
-      "industry": "Machinery",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
@@ -1570,7 +1570,7 @@
       "identifier": "533900106",
       "pct_of_fund": 0.3,
       "quantity": 89,
-      "market_value": 23124.87,
+      "market_value": 23309.1,
       "sector": "Industrials",
       "industry": "Machinery",
       "security_type": "DOMESTIC COMMON STOCK"
@@ -1581,7 +1581,7 @@
       "identifier": "67059N108",
       "pct_of_fund": 0.29,
       "quantity": 454,
-      "market_value": 22858.9,
+      "market_value": 22899.76,
       "sector": "Information Technology",
       "industry": "Software",
       "security_type": "DOMESTIC COMMON STOCK"
@@ -1592,7 +1592,7 @@
       "identifier": "781154109",
       "pct_of_fund": 0.29,
       "quantity": 162,
-      "market_value": 22739.94,
+      "market_value": 22882.5,
       "sector": "Information Technology",
       "industry": "Software",
       "security_type": "DOMESTIC COMMON STOCK"
@@ -1601,9 +1601,9 @@
       "name": "WESTERN DIGITAL CORP",
       "ticker": "WDC",
       "identifier": "958102105",
-      "pct_of_fund": 0.28,
+      "pct_of_fund": 0.29,
       "quantity": 63,
-      "market_value": 22144.5,
+      "market_value": 22845.06,
       "sector": "Information Technology",
       "industry": "Computers & Peripherals",
       "security_type": "DOMESTIC COMMON STOCK"
@@ -1612,22 +1612,11 @@
       "name": "HUBBELL INC COMMON STOCK",
       "ticker": "HUBB",
       "identifier": "443510607",
-      "pct_of_fund": 0.28,
+      "pct_of_fund": 0.29,
       "quantity": 51,
-      "market_value": 22047.81,
+      "market_value": 22594.53,
       "sector": "Industrials",
       "industry": "Electrical Equipment",
-      "security_type": "DOMESTIC COMMON STOCK"
-    },
-    {
-      "name": "MONGODB INC COMMON STOCK",
-      "ticker": "MDB",
-      "identifier": "60937P106",
-      "pct_of_fund": 0.28,
-      "quantity": 77,
-      "market_value": 21756.35,
-      "sector": "Information Technology",
-      "industry": "IT Services",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
@@ -1636,21 +1625,10 @@
       "identifier": "253868103",
       "pct_of_fund": 0.28,
       "quantity": 127,
-      "market_value": 21730.97,
+      "market_value": 22067.52,
       "sector": "Real Estate",
       "industry": "Specialized REITs",
       "security_type": "REIT"
-    },
-    {
-      "name": "ELANCO ANIMAL HEALTH INC",
-      "ticker": "ELAN",
-      "identifier": "28414H103",
-      "pct_of_fund": 0.28,
-      "quantity": 806,
-      "market_value": 21641.1,
-      "sector": "Health Care",
-      "industry": "Pharmaceuticals",
-      "security_type": "DOMESTIC COMMON STOCK"
     },
     {
       "name": "TRACTOR SUPPLY CO COMMON",
@@ -1658,9 +1636,31 @@
       "identifier": "892356106",
       "pct_of_fund": 0.28,
       "quantity": 619,
-      "market_value": 21553.58,
+      "market_value": 21887.84,
       "sector": "Consumer Discretionary",
       "industry": "Specialty Retail",
+      "security_type": "DOMESTIC COMMON STOCK"
+    },
+    {
+      "name": "MONGODB INC COMMON STOCK",
+      "ticker": "MDB",
+      "identifier": "60937P106",
+      "pct_of_fund": 0.28,
+      "quantity": 77,
+      "market_value": 21727.09,
+      "sector": "Information Technology",
+      "industry": "IT Services",
+      "security_type": "DOMESTIC COMMON STOCK"
+    },
+    {
+      "name": "ELANCO ANIMAL HEALTH INC",
+      "ticker": "ELAN",
+      "identifier": "28414H103",
+      "pct_of_fund": 0.28,
+      "quantity": 806,
+      "market_value": 21592.74,
+      "sector": "Health Care",
+      "industry": "Pharmaceuticals",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
@@ -1669,20 +1669,9 @@
       "identifier": "565394103",
       "pct_of_fund": 0.27,
       "quantity": 378,
-      "market_value": 21292.74,
+      "market_value": 21232.26,
       "sector": "Consumer Staples",
       "industry": "Consumer Staples Distribution & Retail",
-      "security_type": "DOMESTIC COMMON STOCK"
-    },
-    {
-      "name": "PAYLOCITY HOLDING CORP",
-      "ticker": "PCTY",
-      "identifier": "70438V106",
-      "pct_of_fund": 0.27,
-      "quantity": 119,
-      "market_value": 21101.08,
-      "sector": "Industrials",
-      "industry": "Professional Services",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
@@ -1691,9 +1680,20 @@
       "identifier": "744320102",
       "pct_of_fund": 0.27,
       "quantity": 192,
-      "market_value": 20977.92,
+      "market_value": 21129.6,
       "sector": "Financials",
       "industry": "Insurance",
+      "security_type": "DOMESTIC COMMON STOCK"
+    },
+    {
+      "name": "PAYLOCITY HOLDING CORP",
+      "ticker": "PCTY",
+      "identifier": "70438V106",
+      "pct_of_fund": 0.27,
+      "quantity": 119,
+      "market_value": 21063.0,
+      "sector": "Industrials",
+      "industry": "Professional Services",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
@@ -1702,7 +1702,7 @@
       "identifier": "013872106",
       "pct_of_fund": 0.27,
       "quantity": 580,
-      "market_value": 20943.8,
+      "market_value": 20920.6,
       "sector": "Materials",
       "industry": "Metals & Mining",
       "security_type": "DOMESTIC COMMON STOCK"
@@ -1711,22 +1711,11 @@
       "name": "POST HOLDINGS INC COMMON",
       "ticker": "POST",
       "identifier": "737446104",
-      "pct_of_fund": 0.27,
+      "pct_of_fund": 0.26,
       "quantity": 286,
-      "market_value": 20872.28,
+      "market_value": 20714.98,
       "sector": "Consumer Staples",
       "industry": "Food Products",
-      "security_type": "DOMESTIC COMMON STOCK"
-    },
-    {
-      "name": "BRIDGEBIO PHARMA INC",
-      "ticker": "BBIO",
-      "identifier": "10806X102",
-      "pct_of_fund": 0.26,
-      "quantity": 226,
-      "market_value": 20064.28,
-      "sector": "Health Care",
-      "industry": "Biotechnology",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
@@ -1735,31 +1724,20 @@
       "identifier": "000360206",
       "pct_of_fund": 0.26,
       "quantity": 228,
-      "market_value": 19963.68,
+      "market_value": 20152.92,
       "sector": "Industrials",
       "industry": "Building Products",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
-      "name": "GODADDY INC COMMON STOCK",
-      "ticker": "GDDY",
-      "identifier": "380237107",
-      "pct_of_fund": 0.24,
-      "quantity": 181,
-      "market_value": 18997.76,
-      "sector": "Information Technology",
-      "industry": "IT Services",
-      "security_type": "DOMESTIC COMMON STOCK"
-    },
-    {
-      "name": "ENVISTA HOLDINGS CORP",
-      "ticker": "NVST",
-      "identifier": "29415F104",
-      "pct_of_fund": 0.24,
-      "quantity": 814,
-      "market_value": 18990.62,
+      "name": "BRIDGEBIO PHARMA INC",
+      "ticker": "BBIO",
+      "identifier": "10806X102",
+      "pct_of_fund": 0.26,
+      "quantity": 226,
+      "market_value": 20066.54,
       "sector": "Health Care",
-      "industry": "Health Care Equipment & Supplies",
+      "industry": "Biotechnology",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
@@ -1768,31 +1746,20 @@
       "identifier": "16119P108",
       "pct_of_fund": 0.24,
       "quantity": 107,
-      "market_value": 18798.83,
+      "market_value": 19172.26,
       "sector": "Communication Services",
       "industry": "Media",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
-      "name": "DATADOG INC COMMON STOCK",
-      "ticker": "DDOG",
-      "identifier": "23804L103",
+      "name": "ENVISTA HOLDINGS CORP",
+      "ticker": "NVST",
+      "identifier": "29415F104",
       "pct_of_fund": 0.24,
-      "quantity": 95,
-      "market_value": 18662.75,
-      "sector": "Information Technology",
-      "industry": "Software",
-      "security_type": "DOMESTIC COMMON STOCK"
-    },
-    {
-      "name": "LPL FINANCIAL HOLDINGS",
-      "ticker": "LPLA",
-      "identifier": "50212V100",
-      "pct_of_fund": 0.24,
-      "quantity": 74,
-      "market_value": 18465.96,
-      "sector": "Financials",
-      "industry": "Capital Markets",
+      "quantity": 814,
+      "market_value": 19161.56,
+      "sector": "Health Care",
+      "industry": "Health Care Equipment & Supplies",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
@@ -1801,31 +1768,53 @@
       "identifier": "55024U109",
       "pct_of_fund": 0.24,
       "quantity": 29,
-      "market_value": 18353.23,
+      "market_value": 18675.71,
       "sector": "Information Technology",
       "industry": "Communications Equipment",
+      "security_type": "DOMESTIC COMMON STOCK"
+    },
+    {
+      "name": "LPL FINANCIAL HOLDINGS",
+      "ticker": "LPLA",
+      "identifier": "50212V100",
+      "pct_of_fund": 0.24,
+      "quantity": 74,
+      "market_value": 18622.1,
+      "sector": "Financials",
+      "industry": "Capital Markets",
+      "security_type": "DOMESTIC COMMON STOCK"
+    },
+    {
+      "name": "GODADDY INC COMMON STOCK",
+      "ticker": "GDDY",
+      "identifier": "380237107",
+      "pct_of_fund": 0.24,
+      "quantity": 181,
+      "market_value": 18615.85,
+      "sector": "Information Technology",
+      "industry": "IT Services",
+      "security_type": "DOMESTIC COMMON STOCK"
+    },
+    {
+      "name": "DATADOG INC COMMON STOCK",
+      "ticker": "DDOG",
+      "identifier": "23804L103",
+      "pct_of_fund": 0.24,
+      "quantity": 95,
+      "market_value": 18544.0,
+      "sector": "Information Technology",
+      "industry": "Software",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
       "name": "PUBLIC SERVICE ENTERPRISE",
       "ticker": "PEG",
       "identifier": "744573106",
-      "pct_of_fund": 0.23,
+      "pct_of_fund": 0.24,
       "quantity": 246,
-      "market_value": 18272.88,
+      "market_value": 18454.92,
       "sector": "Utilities",
       "industry": "Multi-Utilities",
-      "security_type": "DOMESTIC COMMON STOCK"
-    },
-    {
-      "name": "BOOZ ALLEN HAMILTON",
-      "ticker": "BAH",
-      "identifier": "099502106",
-      "pct_of_fund": 0.23,
-      "quantity": 169,
-      "market_value": 18211.44,
-      "sector": "Industrials",
-      "industry": "Professional Services",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
@@ -1834,31 +1823,42 @@
       "identifier": "750917106",
       "pct_of_fund": 0.23,
       "quantity": 188,
-      "market_value": 17873.16,
+      "market_value": 18194.64,
       "sector": "Information Technology",
       "industry": "Semiconductors & Semiconductor Equipment",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
-      "name": "AXON ENTERPRISE INC",
-      "ticker": "AXON",
-      "identifier": "05464C101",
+      "name": "BOOZ ALLEN HAMILTON",
+      "ticker": "BAH",
+      "identifier": "099502106",
       "pct_of_fund": 0.23,
-      "quantity": 41,
-      "market_value": 17711.59,
+      "quantity": 169,
+      "market_value": 17968.08,
       "sector": "Industrials",
-      "industry": "Aerospace & Defense",
+      "industry": "Professional Services",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
       "name": "ALLY FINANCIAL INC COMMON",
       "ticker": "ALLY",
       "identifier": "02005N100",
-      "pct_of_fund": 0.22,
+      "pct_of_fund": 0.23,
       "quantity": 469,
-      "market_value": 17456.18,
+      "market_value": 17732.89,
       "sector": "Financials",
       "industry": "Consumer Finance",
+      "security_type": "DOMESTIC COMMON STOCK"
+    },
+    {
+      "name": "AXON ENTERPRISE INC",
+      "ticker": "AXON",
+      "identifier": "05464C101",
+      "pct_of_fund": 0.22,
+      "quantity": 41,
+      "market_value": 17381.13,
+      "sector": "Industrials",
+      "industry": "Aerospace & Defense",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
@@ -1867,20 +1867,9 @@
       "identifier": "892672106",
       "pct_of_fund": 0.22,
       "quantity": 138,
-      "market_value": 17274.84,
+      "market_value": 17280.36,
       "sector": "Financials",
       "industry": "Capital Markets",
-      "security_type": "DOMESTIC COMMON STOCK"
-    },
-    {
-      "name": "LKQ CORP COMMON STOCK USD",
-      "ticker": "LKQ",
-      "identifier": "501889208",
-      "pct_of_fund": 0.21,
-      "quantity": 862,
-      "market_value": 16179.74,
-      "sector": "Consumer Discretionary",
-      "industry": "Distributors",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
@@ -1889,9 +1878,20 @@
       "identifier": "771049103",
       "pct_of_fund": 0.21,
       "quantity": 214,
-      "market_value": 16142.02,
+      "market_value": 16424.5,
       "sector": "Communication Services",
       "industry": "Entertainment",
+      "security_type": "DOMESTIC COMMON STOCK"
+    },
+    {
+      "name": "LKQ CORP COMMON STOCK USD",
+      "ticker": "LKQ",
+      "identifier": "501889208",
+      "pct_of_fund": 0.21,
+      "quantity": 862,
+      "market_value": 16386.62,
+      "sector": "Consumer Discretionary",
+      "industry": "Distributors",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
@@ -1900,7 +1900,7 @@
       "identifier": "55405Y100",
       "pct_of_fund": 0.2,
       "quantity": 61,
-      "market_value": 15605.02,
+      "market_value": 15275.01,
       "sector": "Information Technology",
       "industry": "Semiconductors & Semiconductor Equipment",
       "security_type": "DOMESTIC COMMON STOCK"
@@ -1911,7 +1911,7 @@
       "identifier": "776696106",
       "pct_of_fund": 0.19,
       "quantity": 33,
-      "market_value": 14943.06,
+      "market_value": 14739.12,
       "sector": "Information Technology",
       "industry": "Software",
       "security_type": "DOMESTIC COMMON STOCK"
@@ -1920,22 +1920,11 @@
       "name": "GARTNER INC COMMON STOCK",
       "ticker": "IT",
       "identifier": "366651107",
-      "pct_of_fund": 0.19,
+      "pct_of_fund": 0.18,
       "quantity": 84,
-      "market_value": 14469.0,
+      "market_value": 14385.84,
       "sector": "Information Technology",
       "industry": "IT Services",
-      "security_type": "DOMESTIC COMMON STOCK"
-    },
-    {
-      "name": "DEXCOM INC COMMON STOCK",
-      "ticker": "DXCM",
-      "identifier": "252131107",
-      "pct_of_fund": 0.18,
-      "quantity": 177,
-      "market_value": 14220.18,
-      "sector": "Health Care",
-      "industry": "Health Care Equipment & Supplies",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
@@ -1944,9 +1933,20 @@
       "identifier": "316773100",
       "pct_of_fund": 0.18,
       "quantity": 305,
-      "market_value": 14206.9,
+      "market_value": 14298.4,
       "sector": "Financials",
       "industry": "Commercial Banks",
+      "security_type": "DOMESTIC COMMON STOCK"
+    },
+    {
+      "name": "DEXCOM INC COMMON STOCK",
+      "ticker": "DXCM",
+      "identifier": "252131107",
+      "pct_of_fund": 0.18,
+      "quantity": 177,
+      "market_value": 14259.12,
+      "sector": "Health Care",
+      "industry": "Health Care Equipment & Supplies",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
@@ -1955,7 +1955,7 @@
       "identifier": "070830104",
       "pct_of_fund": 0.18,
       "quantity": 1030,
-      "market_value": 14152.2,
+      "market_value": 14183.1,
       "sector": "Consumer Discretionary",
       "industry": "Specialty Retail",
       "security_type": "DOMESTIC COMMON STOCK"
@@ -1966,7 +1966,7 @@
       "identifier": "G3323L100",
       "pct_of_fund": 0.18,
       "quantity": 40,
-      "market_value": 14037.2,
+      "market_value": 14166.8,
       "sector": "Information Technology",
       "industry": "Electronic Equipment, Instruments & Components",
       "security_type": "DOMESTIC COMMON STOCK"
@@ -1975,22 +1975,11 @@
       "name": "COEUR MINING INC COMMON",
       "ticker": "CDE",
       "identifier": "192108504",
-      "pct_of_fund": 0.17,
+      "pct_of_fund": 0.18,
       "quantity": 1105,
-      "market_value": 13503.1,
+      "market_value": 13757.25,
       "sector": "Materials",
       "industry": "Metals & Mining",
-      "security_type": "DOMESTIC COMMON STOCK"
-    },
-    {
-      "name": "PINTEREST INC COMMON",
-      "ticker": "PINS",
-      "identifier": "72352L106",
-      "pct_of_fund": 0.17,
-      "quantity": 647,
-      "market_value": 13392.9,
-      "sector": "Communication Services",
-      "industry": "Interactive Media & Services",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
@@ -1999,42 +1988,20 @@
       "identifier": "372460105",
       "pct_of_fund": 0.17,
       "quantity": 113,
-      "market_value": 13183.71,
+      "market_value": 13383.72,
       "sector": "Consumer Discretionary",
       "industry": "Distributors",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
-      "name": "BLOCK INC COMMON STOCK",
-      "ticker": "XYZ",
-      "identifier": "852234103",
+      "name": "PINTEREST INC COMMON",
+      "ticker": "PINS",
+      "identifier": "72352L106",
       "pct_of_fund": 0.17,
-      "quantity": 173,
-      "market_value": 12848.71,
-      "sector": "Financials",
-      "industry": "Financial Services",
-      "security_type": "DOMESTIC COMMON STOCK"
-    },
-    {
-      "name": "CHEMOURS CO/THE COMMON",
-      "ticker": "CC",
-      "identifier": "163851108",
-      "pct_of_fund": 0.16,
-      "quantity": 1157,
-      "market_value": 12738.57,
-      "sector": "Materials",
-      "industry": "Chemicals",
-      "security_type": "DOMESTIC COMMON STOCK"
-    },
-    {
-      "name": "HUBSPOT INC COMMON STOCK",
-      "ticker": "HUBS",
-      "identifier": "443573100",
-      "pct_of_fund": 0.16,
-      "quantity": 80,
-      "market_value": 12693.6,
-      "sector": "Information Technology",
-      "industry": "Software",
+      "quantity": 647,
+      "market_value": 13237.62,
+      "sector": "Communication Services",
+      "industry": "Interactive Media & Services",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
@@ -2043,9 +2010,42 @@
       "identifier": "92537N108",
       "pct_of_fund": 0.16,
       "quantity": 69,
-      "market_value": 12537.99,
+      "market_value": 12900.93,
       "sector": "Industrials",
       "industry": "Electrical Equipment",
+      "security_type": "DOMESTIC COMMON STOCK"
+    },
+    {
+      "name": "CHEMOURS CO/THE COMMON",
+      "ticker": "CC",
+      "identifier": "163851108",
+      "pct_of_fund": 0.16,
+      "quantity": 1157,
+      "market_value": 12784.85,
+      "sector": "Materials",
+      "industry": "Chemicals",
+      "security_type": "DOMESTIC COMMON STOCK"
+    },
+    {
+      "name": "BLOCK INC COMMON STOCK",
+      "ticker": "XYZ",
+      "identifier": "852234103",
+      "pct_of_fund": 0.16,
+      "quantity": 173,
+      "market_value": 12781.24,
+      "sector": "Financials",
+      "industry": "Financial Services",
+      "security_type": "DOMESTIC COMMON STOCK"
+    },
+    {
+      "name": "HUBSPOT INC COMMON STOCK",
+      "ticker": "HUBS",
+      "identifier": "443573100",
+      "pct_of_fund": 0.16,
+      "quantity": 80,
+      "market_value": 12552.8,
+      "sector": "Information Technology",
+      "industry": "Software",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
@@ -2054,7 +2054,7 @@
       "identifier": "25402D102",
       "pct_of_fund": 0.16,
       "quantity": 152,
-      "market_value": 12427.52,
+      "market_value": 12465.52,
       "sector": "Information Technology",
       "industry": "IT Services",
       "security_type": "DOMESTIC COMMON STOCK"
@@ -2065,42 +2065,9 @@
       "identifier": "494368103",
       "pct_of_fund": 0.16,
       "quantity": 122,
-      "market_value": 12346.4,
+      "market_value": 12385.44,
       "sector": "Consumer Staples",
       "industry": "Household Products",
-      "security_type": "DOMESTIC COMMON STOCK"
-    },
-    {
-      "name": "LYONDELLBASELL INDUSTRIES",
-      "ticker": "LYB",
-      "identifier": "N53745100",
-      "pct_of_fund": 0.14,
-      "quantity": 238,
-      "market_value": 11255.02,
-      "sector": "Materials",
-      "industry": "Chemicals",
-      "security_type": "DOMESTIC COMMON STOCK"
-    },
-    {
-      "name": "FLUTTER ENTERTAINMENT PLC",
-      "ticker": "FLUT",
-      "identifier": "G3643J108",
-      "pct_of_fund": 0.14,
-      "quantity": 155,
-      "market_value": 11116.6,
-      "sector": "Consumer Discretionary",
-      "industry": "Hotels, Restaurants & Leisure",
-      "security_type": "DOMESTIC COMMON STOCK"
-    },
-    {
-      "name": "APTIV PLC COMMON STOCK",
-      "ticker": "APTV",
-      "identifier": "G3265R107",
-      "pct_of_fund": 0.14,
-      "quantity": 295,
-      "market_value": 10858.95,
-      "sector": "Consumer Discretionary",
-      "industry": "Automobile Components",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
@@ -2109,10 +2076,43 @@
       "identifier": "03064D108",
       "pct_of_fund": 0.14,
       "quantity": 716,
-      "market_value": 10661.24,
+      "market_value": 11312.8,
       "sector": "Real Estate",
       "industry": "Industrial REITs",
       "security_type": "REIT"
+    },
+    {
+      "name": "FLUTTER ENTERTAINMENT PLC",
+      "ticker": "FLUT",
+      "identifier": "G3643J108",
+      "pct_of_fund": 0.14,
+      "quantity": 155,
+      "market_value": 11246.8,
+      "sector": "Consumer Discretionary",
+      "industry": "Hotels, Restaurants & Leisure",
+      "security_type": "DOMESTIC COMMON STOCK"
+    },
+    {
+      "name": "LYONDELLBASELL INDUSTRIES",
+      "ticker": "LYB",
+      "identifier": "N53745100",
+      "pct_of_fund": 0.14,
+      "quantity": 238,
+      "market_value": 11138.4,
+      "sector": "Materials",
+      "industry": "Chemicals",
+      "security_type": "DOMESTIC COMMON STOCK"
+    },
+    {
+      "name": "APTIV PLC COMMON STOCK",
+      "ticker": "APTV",
+      "identifier": "G3265R107",
+      "pct_of_fund": 0.14,
+      "quantity": 295,
+      "market_value": 11006.45,
+      "sector": "Consumer Discretionary",
+      "industry": "Automobile Components",
+      "security_type": "DOMESTIC COMMON STOCK"
     },
     {
       "name": "ASTERA LABS INC COMMON",
@@ -2120,9 +2120,20 @@
       "identifier": "04626A103",
       "pct_of_fund": 0.12,
       "quantity": 44,
-      "market_value": 9167.84,
+      "market_value": 9326.68,
       "sector": "Information Technology",
       "industry": "Semiconductors & Semiconductor Equipment",
+      "security_type": "DOMESTIC COMMON STOCK"
+    },
+    {
+      "name": "COHERENT CORP COMMON",
+      "ticker": "COHR",
+      "identifier": "19247G107",
+      "pct_of_fund": 0.11,
+      "quantity": 32,
+      "market_value": 8375.36,
+      "sector": "Information Technology",
+      "industry": "Electronic Equipment, Instruments & Components",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
@@ -2131,7 +2142,7 @@
       "identifier": "73278L105",
       "pct_of_fund": 0.11,
       "quantity": 42,
-      "market_value": 8292.9,
+      "market_value": 8333.22,
       "sector": "Consumer Discretionary",
       "industry": "Distributors",
       "security_type": "DOMESTIC COMMON STOCK"
@@ -2140,22 +2151,11 @@
       "name": "PEOPLE INC COMMON STOCK",
       "ticker": "PPLI",
       "identifier": "44891N208",
-      "pct_of_fund": 0.11,
+      "pct_of_fund": 0.1,
       "quantity": 200,
-      "market_value": 8248.0,
+      "market_value": 8086.0,
       "sector": "Communication Services",
       "industry": "Interactive Media & Services",
-      "security_type": "DOMESTIC COMMON STOCK"
-    },
-    {
-      "name": "COHERENT CORP COMMON",
-      "ticker": "COHR",
-      "identifier": "19247G107",
-      "pct_of_fund": 0.1,
-      "quantity": 32,
-      "market_value": 7956.16,
-      "sector": "Information Technology",
-      "industry": "Electronic Equipment, Instruments & Components",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
@@ -2164,7 +2164,7 @@
       "identifier": "87305R109",
       "pct_of_fund": 0.1,
       "quantity": 111,
-      "market_value": 7722.27,
+      "market_value": 7712.28,
       "sector": "Information Technology",
       "industry": "Electronic Equipment, Instruments & Components",
       "security_type": "DOMESTIC COMMON STOCK"
@@ -2175,20 +2175,9 @@
       "identifier": "925815102",
       "pct_of_fund": 0.09,
       "quantity": 52,
-      "market_value": 6898.84,
+      "market_value": 6890.0,
       "sector": "Industrials",
       "industry": "Electrical Equipment",
-      "security_type": "DOMESTIC COMMON STOCK"
-    },
-    {
-      "name": "TRADE DESK INC/THE COMMON",
-      "ticker": "TTD",
-      "identifier": "88339J105",
-      "pct_of_fund": 0.08,
-      "quantity": 388,
-      "market_value": 5986.84,
-      "sector": "Communication Services",
-      "industry": "Media",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
@@ -2197,9 +2186,20 @@
       "identifier": "109194100",
       "pct_of_fund": 0.08,
       "quantity": 127,
-      "market_value": 5953.76,
+      "market_value": 5915.66,
       "sector": "Consumer Discretionary",
       "industry": "Diversified Consumer Services",
+      "security_type": "DOMESTIC COMMON STOCK"
+    },
+    {
+      "name": "TRADE DESK INC/THE COMMON",
+      "ticker": "TTD",
+      "identifier": "88339J105",
+      "pct_of_fund": 0.07,
+      "quantity": 388,
+      "market_value": 5827.76,
+      "sector": "Communication Services",
+      "industry": "Media",
       "security_type": "DOMESTIC COMMON STOCK"
     },
     {
@@ -2208,7 +2208,7 @@
       "identifier": "19260Q107",
       "pct_of_fund": 0.07,
       "quantity": 54,
-      "market_value": 5242.32,
+      "market_value": 5304.42,
       "sector": "Financials",
       "industry": "Capital Markets",
       "security_type": "DOMESTIC COMMON STOCK"
@@ -2219,7 +2219,7 @@
       "identifier": "63947X101",
       "pct_of_fund": 0.07,
       "quantity": 290,
-      "market_value": 5170.7,
+      "market_value": 5141.7,
       "sector": "Information Technology",
       "industry": "Software",
       "security_type": "DOMESTIC COMMON STOCK"
@@ -2230,7 +2230,7 @@
       "identifier": "Y2573F102",
       "pct_of_fund": 0.07,
       "quantity": 60,
-      "market_value": 5071.8,
+      "market_value": 5116.2,
       "sector": "Information Technology",
       "industry": "Electronic Equipment, Instruments & Components",
       "security_type": "DOMESTIC COMMON STOCK"
@@ -2241,7 +2241,7 @@
       "identifier": "92686J106",
       "pct_of_fund": 0.06,
       "quantity": 170,
-      "market_value": 4744.7,
+      "market_value": 4782.1,
       "sector": "Health Care",
       "industry": "Biotechnology",
       "security_type": "DOMESTIC COMMON STOCK"
@@ -2250,9 +2250,9 @@
       "name": "CREDO TECHNOLOGY GROUP",
       "ticker": "CRDO",
       "identifier": "G25457105",
-      "pct_of_fund": 0.05,
+      "pct_of_fund": 0.06,
       "quantity": 45,
-      "market_value": 4198.95,
+      "market_value": 4364.55,
       "sector": "Information Technology",
       "industry": "Semiconductors & Semiconductor Equipment",
       "security_type": "DOMESTIC COMMON STOCK"
@@ -2263,7 +2263,7 @@
       "identifier": "219798105",
       "pct_of_fund": 0.05,
       "quantity": 457,
-      "market_value": 3879.93,
+      "market_value": 3729.12,
       "sector": "Health Care",
       "industry": "Health Care Equipment & Supplies",
       "security_type": "DOMESTIC COMMON STOCK"
@@ -2272,9 +2272,9 @@
       "name": "SUPER MICRO COMPUTER INC",
       "ticker": "SMCI",
       "identifier": "86800U302",
-      "pct_of_fund": 0.03,
+      "pct_of_fund": 0.04,
       "quantity": 101,
-      "market_value": 2623.98,
+      "market_value": 2767.4,
       "sector": "Information Technology",
       "industry": "Computers & Peripherals",
       "security_type": "DOMESTIC COMMON STOCK"
@@ -2283,9 +2283,9 @@
       "name": "MCR EM S&P SC 03/19/2027",
       "ticker": "MMCH7",
       "identifier": "LVLH7ID",
-      "pct_of_fund": 0.03,
+      "pct_of_fund": 0.02,
       "quantity": 8,
-      "market_value": 2215.2,
+      "market_value": 1879.2,
       "sector": "",
       "industry": "",
       "security_type": "EQUITY INDEX FUTURES"
@@ -2294,9 +2294,9 @@
       "name": "CASH",
       "ticker": "",
       "identifier": "CASH",
-      "pct_of_fund": -0.01,
-      "quantity": -750,
-      "market_value": -750.42,
+      "pct_of_fund": 0.02,
+      "quantity": 1494,
+      "market_value": 1494.78,
       "sector": "",
       "industry": "",
       "security_type": "CURRENCIES"
@@ -2305,9 +2305,9 @@
       "name": "USD - FOR FUTURES",
       "ticker": "",
       "identifier": "USQ",
-      "pct_of_fund": -0.03,
-      "quantity": -2705,
-      "market_value": -2705.4,
+      "pct_of_fund": -0.04,
+      "quantity": -3457,
+      "market_value": -3457.4,
       "sector": "",
       "industry": "",
       "security_type": "CURRENCIES"
